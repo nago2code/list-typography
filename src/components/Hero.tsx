@@ -7,7 +7,7 @@ interface HeroProps {
   onOpenLeadModal: (source: string) => void;
 }
 
-const HERO_IMAGE = '/src/assets/images/hero_print_studio_1795852543498.jpg';
+const HERO_IMAGE = `${import.meta.env.BASE_URL}src/assets/images/hero_print_studio_1795852543498.jpg`;
 
 const HERO_PILLARS = [
   {

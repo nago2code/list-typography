@@ -416,7 +416,7 @@ export const PORTFOLIO_WORKS: PortfolioWork[] = [
     description: 'Серия кашированных и крафт-коробок со слепым тиснением логотипа и брендированной бумагой тишью в фирменном лаймовом цвете.',
     tag: 'упаковка',
     specs: 'Картон 350 г/м² · Вырубка · Тиснение',
-    image: '/src/assets/images/work_brand_packaging_1795852543321.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/work_brand_packaging_1795852543321.jpg`,
     calculatorProduct: 'packaging',
   },
   {
@@ -425,7 +425,7 @@ export const PORTFOLIO_WORKS: PortfolioWork[] = [
     description: 'Навесные бирки на хлопковом и крафт-картоне 600 г/м² с конгревным тиснением, матовыми чёрными люверсами и вощёным шнуром.',
     tag: 'полиграфия',
     specs: 'Хлопок и крафт · Конгрев · Люверсы',
-    image: '/src/assets/images/work_clothing_tags_1795852544658.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/work_clothing_tags_1795852544658.jpg`,
     calculatorProduct: 'labels',
   },
   {
@@ -452,7 +452,7 @@ export const PORTFOLIO_WORKS: PortfolioWork[] = [
     description: 'Имиджевый каталог мебельного бренда на 64 полосы с точной цветопробой, швейно-клеевым переплётом и матовой мелованной бумагой.',
     tag: 'полиграфия',
     specs: '64 полосы · Меловка 170 г/м² · КБС',
-    image: '/src/assets/images/work_product_catalog_1795852546077.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/work_product_catalog_1795852546077.jpg`,
     calculatorProduct: 'catalogs',
   },
   {
@@ -461,7 +461,7 @@ export const PORTFOLIO_WORKS: PortfolioWork[] = [
     description: 'Влагостойкие виниловые стикеры с контурной плоттерной резкой и рулонные матовые этикетки для крафтовой обжарки кофе.',
     tag: 'полиграфия',
     specs: 'Винил 100 мкм · Контурная резка · Рулон',
-    image: '/src/assets/images/work_stickers_labels_1795852546691.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/work_stickers_labels_1795852546691.jpg`,
     calculatorProduct: 'stickers',
   },
   {
@@ -470,7 +470,7 @@ export const PORTFOLIO_WORKS: PortfolioWork[] = [
     description: 'Комплект участника бизнес-форума: блокнот с ламинацией soft-touch, плотный хлопковый шопер, бейдж на тканевой ленте и папка.',
     tag: 'мерч',
     specs: 'Тираж 300 комплектов · Сборка за 4 дня',
-    image: '/src/assets/images/work_event_merch_1795852548276.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/work_event_merch_1795852548276.jpg`,
     calculatorProduct: 'merch',
   },
   {
